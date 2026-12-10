@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [0.7.1] - 2026-12-10
+
+### Changed
+- Require CLI loading, tests, and typechecks against Pi 1.6.0 and npm `latest` before publishing. Editor behavior and settings are unchanged.
+
 ## [0.7.0] - 2026-11-24
 
 ### Changed
